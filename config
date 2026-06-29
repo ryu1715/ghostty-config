@@ -7,6 +7,8 @@ font-thicken-strength = 1
 
 adjust-cursor-thickness = 150%
 
+term = xterm-256color
+
 window-padding-x = 10
 window-padding-y = 10
 window-padding-balance
@@ -21,5 +23,5 @@ split-divider-color = #ff8700
 
 macos-titlebar-style = tabs
 
-
-
+# 選択したテキストを自動でクリップボードにコピー
+copy-on-select = clipboard
