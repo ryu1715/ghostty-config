@@ -25,3 +25,31 @@ macos-titlebar-style = tabs
 
 # 選択したテキストを自動でクリップボードにコピー
 copy-on-select = clipboard
+
+# herdr (TUI マルチプレクサ) にタブ・ペイン操作を委ねるため Cmd 系を解放する
+# ここで unbind したキーは herdr 側 (~/.config/herdr/config.toml) の
+# cmd+... バインドが受け取る
+keybind = super+t=unbind
+keybind = super+w=unbind
+keybind = super+alt+w=unbind
+keybind = super+d=unbind
+keybind = super+shift+d=unbind
+keybind = super+[=unbind
+keybind = super+]=unbind
+keybind = super+shift+[=unbind
+keybind = super+shift+]=unbind
+keybind = super+alt+up=unbind
+keybind = super+alt+down=unbind
+keybind = super+alt+left=unbind
+keybind = super+alt+right=unbind
+keybind = super+shift+enter=unbind
+keybind = super+ctrl+r=unbind
+keybind = super+1=unbind
+keybind = super+2=unbind
+keybind = super+3=unbind
+keybind = super+4=unbind
+keybind = super+5=unbind
+keybind = super+6=unbind
+keybind = super+7=unbind
+keybind = super+8=unbind
+keybind = super+9=unbind
