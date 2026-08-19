@@ -44,12 +44,23 @@ keybind = super+alt+left=unbind
 keybind = super+alt+right=unbind
 keybind = super+shift+enter=unbind
 keybind = super+ctrl+r=unbind
+# Ghostty の既定は数字キーに論理キー (super+1) と物理キー (super+digit_1) の
+# 二重バインドを持つ。物理キー側を外さないと Ghostty がタブ移動を食う
 keybind = super+1=unbind
+keybind = super+digit_1=unbind
 keybind = super+2=unbind
+keybind = super+digit_2=unbind
 keybind = super+3=unbind
+keybind = super+digit_3=unbind
 keybind = super+4=unbind
+keybind = super+digit_4=unbind
 keybind = super+5=unbind
+keybind = super+digit_5=unbind
 keybind = super+6=unbind
+keybind = super+digit_6=unbind
 keybind = super+7=unbind
+keybind = super+digit_7=unbind
 keybind = super+8=unbind
+keybind = super+digit_8=unbind
 keybind = super+9=unbind
+keybind = super+digit_9=unbind
